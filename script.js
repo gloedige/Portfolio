@@ -276,7 +276,7 @@ function handleActiveNavLink(id) {
  * @param {string[]} labels - Labels in the order: pokemon, pollo_loco, join, ongoing.
  */
 function setProjectMenuTexts(labels) {
-    const projectIds = ['pokemon', 'pollo_loco', 'join', 'ongoing'];
+    const projectIds = ['pokemon', 'pollo_loco', 'join', 'coderr'];
     projectIds.forEach((id, index) => {
         const button = document.getElementById(id);
         if (button) {
@@ -306,11 +306,11 @@ function updateMenuTextForMobile() {
  */
 function resetMenuTextForDesktop() {
     if (selectedLanguage === 'de') {
-        setProjectMenuTexts(['1. Pokedex', '2. Pollo Loco', '3. Join', '4. In Planung']);
+        setProjectMenuTexts(['1. Pokedex', '2. Pollo Loco', '3. Join', '4. Coderr']);
         return;
     }
     if (selectedLanguage === 'en') {
-        setProjectMenuTexts(['1. Pokedex', '2. Pollo Loco', '3. Join', '4. Ongoing']);
+        setProjectMenuTexts(['1. Pokedex', '2. Pollo Loco', '3. Join', '4. Coderr']);
         return;
     }
 }
